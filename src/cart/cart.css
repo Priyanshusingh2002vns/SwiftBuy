@@ -1,0 +1,39 @@
+.container{
+    display: flex;
+    flex-direction: row;
+    gap: 20px;
+    flex-wrap: wrap;
+
+}
+
+.item{
+    width: 250px;
+    background-color: orange;
+
+}
+.item img{
+    width: 100%;
+    object-fit: contain;
+}
+.item button{
+    background-color: black;
+    color: orange;
+}
+.item button:hover{
+    background-color: orange;
+    color: black;
+}
+.push{
+    background-color: black;
+    color: orange;
+    border-radius: 50%;
+}
+
+.row{
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: center;
+}
+
+

@@ -1,0 +1,26 @@
+.container{
+    display: flex;
+    flex-direction: row;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+.item{
+    width: 250px;
+    text-align: center;
+    background-color: orange;
+}
+.item img{
+    width: 80%;
+    object-fit: fill;
+    border-radius: 25%;
+}
+.item button{
+    background-color: black;
+    color: orange;
+    transition: 0.5;
+}
+.item button:hover{
+    background-color: orange;
+    color: black;
+    transform: scale(1.05);
+}
